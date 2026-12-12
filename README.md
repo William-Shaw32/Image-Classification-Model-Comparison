@@ -10,15 +10,15 @@ approaches to be swapped and compared.
 
 ## Multilayer Perceptron Confusion Matrix
 
-<img width="1263" height="334" alt="image" src="https://github.com/user-attachments/assets/3c6c4644-90ce-4ebf-a16c-0b7e1ef5390e" />
+<img width="1263" height="334" alt="image" src="docs/images/mlp-confusion-matrix.png" />
 
 ## CNN Training
 
-<img width="185" height="199" alt="image" src="https://github.com/user-attachments/assets/b3c0ec1e-b659-4626-9c31-7d5382ebf07a" />
+<img width="185" height="199" alt="image" src="docs/images/cnn-training.png" />
 
 ## Comparing Model Performance
 
-<img width="319" height="212" alt="image" src="https://github.com/user-attachments/assets/e7917e01-0739-4267-81ca-82d19fc51932" />
+<img width="319" height="212" alt="image" src="docs/images/model-performance.png" />
 
 ## Findings
 The MLP, Naive Bayes, and decision tree models all operated on feature vectors extracted from a pretrained ResNet18 with its final fully connected layer removed and the ImageNet weights kept frozen. The CNNs were trained from scratch on raw images, which is the main reason they underperformed: the ResNet features carry general-purpose visual representations learned from over a million ImageNet images, while the CNN had to learn comparable representations from only 5,000 training samples. The Normal MLP achieved the highest test accuracy at 84.1%, while the custom Naive Bayes implementation matched scikit-learn's reference exactly at 79.1%. The decision tree variants lagged behind across all depths.
